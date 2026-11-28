@@ -3,3 +3,4 @@
 eval/
 notes/
 __pycache__/
+*.tfvars
