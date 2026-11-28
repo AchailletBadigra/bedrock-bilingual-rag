@@ -1,0 +1,5 @@
+.env
+.git
+eval/
+notes/
+__pycache__/
