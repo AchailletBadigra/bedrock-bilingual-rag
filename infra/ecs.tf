@@ -105,5 +105,9 @@ resource "aws_ecs_service" "app" {
     container_port   = 8501
   }
 
+    lifecycle {
+    ignore_changes = [task_definition]
+  }
+
   depends_on = [aws_lb_listener.http]
 }
